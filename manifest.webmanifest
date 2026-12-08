@@ -1,0 +1,16 @@
+{
+  "name": "JalurASN Plus",
+  "short_name": "JalurASN",
+  "description": "Latihan SKD CPNS: try out, pembahasan, peringkat, dan asisten AI.",
+  "start_url": "./#/beranda",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF8FF",
+  "theme_color": "#2E44D9",
+  "lang": "id",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

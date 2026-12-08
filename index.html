@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FBF8FF">
+<meta name="description" content="Latihan SKD CPNS: try out 110 soal, timer, pembahasan, peringkat, dan asisten AI.">
+<title>JalurASN Plus</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rubik:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rubik:wght@500;600;700&display=swap"></noscript>
+<script>try{var t=JSON.parse(localStorage.getItem('jp:tema'));if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="js/core/ui.js">
+<link rel="modulepreload" href="js/core/api.js">
+<link rel="modulepreload" href="js/core/router.js">
+</head>
+<body>
+<div id="app" class="shell">
+  <main id="view" class="flex flex-1 flex-col">
+    <div class="page pt-6" aria-busy="true">
+      <div class="skel h-12 w-2/3"></div>
+      <div class="skel mt-4 h-40"></div>
+      <div class="skel mt-4 h-24"></div>
+    </div>
+  </main>
+  <nav id="nav" class="bottom-nav" style="display:none" aria-label="Menu utama"></nav>
+</div>
+<noscript><p style="padding:24px;font-family:sans-serif">Aplikasi ini memerlukan JavaScript.</p></noscript>
+<script>
+(function(){
+  var v=document.getElementById('view');
+  var pesan=function(j,t){v.innerHTML='<div style="padding:28px 20px;font-family:system-ui,sans-serif;max-width:480px;margin:auto;line-height:1.55"><h2 style="margin:0 0 8px">'+j+'</h2>'+t+'</div>'};
+  if(location.protocol==='file:'){
+    pesan('Buka lewat alamat web, bukan klik ganda berkas','<p>Aplikasi ini tidak bisa dijalankan dengan membuka <b>index.html</b> langsung dari komputer (browser memblokirnya). Unggah ke GitHub Pages lalu buka alamat <b>https://USERNAME.github.io/jalurasn-plus/</b> — lihat PANDUAN-INSTALASI.md bagian B.</p>');
+    return;
+  }
+  setTimeout(function(){
+    if(!window.__jpOk) pesan('Aplikasi belum bisa dimuat','<p>Coba tekan <b>Ctrl+Shift+R</b>. Bila tetap gagal: pastikan folder <b>css</b>, <b>js</b>, dan <b>img</b> ikut terkirim ke GitHub (di repo harus terlihat bersama index.html) dan Pages sudah aktif. Lihat bagian “Bila ada masalah” di PANDUAN-INSTALASI.md.</p>');
+  },8000);
+})();
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
